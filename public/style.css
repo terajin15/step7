@@ -1,0 +1,121 @@
+body {
+    font-family: sans-serif;
+    padding: 40px;
+  }
+  
+  .search-form {
+    margin-bottom: 20px;
+  }
+  
+  input[type="text"], select {
+    padding: 5px;
+    margin-right: 10px;
+  }
+  
+  button {
+    padding: 5px 10px;
+    cursor: pointer;
+  }
+  
+  .btn-orange {
+    background-color: orange;
+    color: white;
+    border: none;
+  }
+  
+  .btn-blue {
+    background-color: #1E90FF;
+    color: white;
+    border: none;
+  }
+  
+  .btn-red {
+    background-color: crimson;
+    color: white;
+    border: none;
+  }
+  
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  .actions form {
+    display: inline;
+  }
+  
+  .pagination {
+    text-align: center;
+  }
+  
+  .pagination span {
+    margin: 0 5px;
+    cursor: pointer;
+  }
+
+  /* style.css */
+
+.detail-table {
+  border: 1px solid #444;
+  padding: 20px;
+  margin-top: 20px;
+  border-collapse: collapse;
+  width: 600px;
+}
+
+.detail-table th {
+  text-align: left;
+  width: 100px;
+  padding: 8px;
+  font-weight: bold;
+}
+
+.detail-table td {
+  padding: 8px;
+}
+
+.action-buttons {
+  margin-top: 20px;
+}
+
+.btn-orange {
+  background-color: orange;
+  color: white;
+  padding: 5px 12px;
+  margin-right: 10px;
+  margin-top: 20px;
+  text-align: left;
+  text-decoration: none;
+}
+
+.btn-blue {
+  background-color: #00aaff;
+  color: white;
+  padding: 5px 12px;
+  margin-right: 10px;
+  margin-top: 20px;
+  text-decoration: none;
+}
+
+textarea::placeholder {
+  color: #999;       
+  opacity: 0.5;     
+  font-style: italic;
+}
+
+.btn-orange:hover {
+  background-color: orange;
+  color: white;
+}
+
+.btn-blue:hover {
+  background-color: #00aaff;
+  color: white;
+}
